@@ -85,6 +85,10 @@ if result:
     print(f"检测到敏感词: {result}")
 ```
 
+在浏览器中立即运行 Python 示例：
+
+[![在 env.now 运行 Python 示例](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/fwwdn/sensitive-stop-words?entrypoint=examples/python_example.py)
+
 ### Java
 
 ```java
